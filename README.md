@@ -14,14 +14,40 @@ Proyecto web de blog desarrollado en Python y Django con gestión de publicacion
 - HTML / CSS
 
 # Funcionalidades principales
-- Listado y detalle de publicaciones.
-- Creación, edición y eliminación de posts (CRUD).
-- Carga y visualización de imágenes en las publicaciones (`ImageField` y configuración multimedia).
-- Configuración de variables de entorno mediante `python-decouple`.
+- Listado de publicaciones en la vista principal y vista de detalle de cada post.
+- Creación, edición y eliminación de publicaciones desde la interfaz web.
+- Carga y visualización de imágenes asociadas a las publicaciones.
+- Registro, inicio de sesión (`login`) y cierre de sesión (`logout`) de usuarios.
+- Protección de rutas sensibles (`crear`, `editar`, `eliminar`) mediante autenticación.
 
 # Instalación y ejecución local
 
 1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/santi08-1/preentrega7_blog.git](https://github.com/santi08-1/preentrega7_blog.git)
-   cd preentrega7_blog
+```bash
+git clone https://github.com/santi08-1/preentrega7_blog.git
+cd preentrega7_blog
+
+2. **Crear y activar el entorno virtual:**
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+3. **Instalar dependencias:**
+```powershell
+pip install -r requirements.txt
+
+4. **Configurar variables de entorno:**
+```powershell
+copy .env.example .env
+
+5. **Preparar base de datos y superusuario:**
+```powershell
+python manage.py migrate
+python manage.py createsuperuser
+
+6. **Arrancar el servidor:**
+```powershell
+python manage.py runserver
+
+
+

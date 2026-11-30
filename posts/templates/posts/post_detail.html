@@ -15,7 +15,7 @@
     <p>{{ post.contenido }}</p>
 
     <hr>
-    <a href="{% url 'editar_post' post.pk %}">Editar</a> |
-    <a href="{% url 'borrar_post' post.pk %}">Borrar</a> |
+    <a href="{% url 'editar_post' post.pk %}">Editar</a>
+  <a href="{% url 'eliminar_post' post.pk %}">Eliminar</a>
     <a href="{% url 'inicio' %}">Volver al inicio</a>
 {% endblock %}
